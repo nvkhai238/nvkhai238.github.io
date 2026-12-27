@@ -5,10 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ninh Van Khai - Software Engineering Student</title>
 <meta name="description" content="Final-year software engineering student at HCMUS with internships at TMA Solutions and Kyanon Digital. Projects in Rust, Node.js, React and LLM applications.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nvkhai238.github.io/">
+<meta property="og:title" content="Ninh Van Khai">
+<meta property="og:description" content="Software engineering student in Ho Chi Minh City. Projects, internships and CV.">
+<meta property="og:image" content="https://nvkhai238.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4c1a20">
 <link rel="icon" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -24,112 +31,129 @@
 </header>
 
 <main id="main">
-  <section class="wrap hero">
-    <div class="text">
-      <h1>Ninh Van Khai</h1>
-      <p class="lead">Final-year software engineering student in Ho Chi Minh City, looking for a backend internship building reliable infrastructure for AI agents.</p>
-      <dl class="facts">
-        <div><dt>GPA at HCMUS</dt><dd>8.46/10</dd></div>
-        <div><dt>Internships</dt><dd>2</dd></div>
-        <div><dt>IELTS (2022)</dt><dd>6.5</dd></div>
-      </dl>
-      <div class="actions">
-        <a class="button solid" href="NinhVanKhai-CV.pdf">View CV (PDF)</a>
-        <a class="button" href="https://github.com/nvkhai238">GitHub</a>
+  <section class="hero">
+    <div class="wrap">
+      <div class="text">
+        <h1>Ninh Van Khai</h1>
+        <p class="lead">Final-year software engineering student in Ho Chi Minh City, looking for a backend internship building reliable infrastructure for AI agents.</p>
+        <div class="actions">
+          <a class="button solid" href="#projects">See projects</a>
+          <a class="button" href="NinhVanKhai-CV.pdf">View CV (PDF)</a>
+        </div>
+        <dl class="facts">
+          <div><dt>GPA at HCMUS</dt><dd>8.46/10</dd></div>
+          <div><dt>Internships</dt><dd>2</dd></div>
+          <div><dt>IELTS (2022)</dt><dd>6.5</dd></div>
+        </dl>
       </div>
-    </div>
-    <div class="shots" aria-hidden="true">
-      <img src="img/eduplatform.webp" width="1280" height="736" alt="">
-      <img src="img/wordhaven.webp" width="1280" height="736" alt="">
+      <div class="shots" aria-hidden="true">
+        <img src="img/wordhaven.webp" width="1920" height="1200" alt="">
+        <img src="img/eduplatform.webp" width="1920" height="1200" alt="">
+        <img class="phone" src="img/cpr-coach-phone.webp" width="585" height="1200" alt="">
+      </div>
     </div>
   </section>
 
-  <div id="projects">
+  <div class="projects" id="projects">
+    <h2 class="wrap">Personal projects</h2>
     <section class="project edu" aria-labelledby="edu">
       <div class="wrap">
         <div class="text">
-          <h2 id="edu">EduPlatform</h2>
-          <p>An online learning platform with an AI tutor that cites its sources.</p>
+          <h3 id="edu">EduPlatform</h3>
+          <p class="summary">An online learning platform with an AI tutor that cites its sources.</p>
           <ul>
             <li>The tutor calls tools, streams its answers and finds sources with hybrid vector and full-text search inside PostgreSQL.</li>
             <li>Retrieval is limited by enrollment, so paid lesson text only reaches learners who bought the course.</li>
             <li>VNPay (sandbox) orders are confirmed only by the signed server-to-server callback, handled idempotently.</li>
             <li>JWT auth, role-based access, and CI with API and end-to-end tests.</li>
           </ul>
-          <p class="tech">React, TypeScript, Express.js, PostgreSQL (pgvector), Prisma, Docker, AWS Lightsail</p>
+          <ul class="tech" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Express.js</li><li>PostgreSQL (pgvector)</li><li>Prisma</li><li>Docker</li><li>AWS Lightsail</li></ul>
           <div class="actions">
             <a class="button" href="https://eduplatform.io.vn">Open EduPlatform</a>
             <a href="https://github.com/nvkhai238/EduPlatform">EduPlatform source</a>
           </div>
         </div>
-        <img src="img/eduplatform.webp" width="1280" height="736" loading="lazy" alt="EduPlatform home page, in Vietnamese, introducing its courses and AI tutor">
+        <div class="stage">
+          <img src="img/eduplatform.webp" width="1920" height="1200" loading="lazy" alt="EduPlatform home page, in Vietnamese, introducing its courses and AI tutor">
+          <img class="phone" src="img/eduplatform-phone.webp" width="585" height="1200" loading="lazy" alt="">
+        </div>
       </div>
     </section>
 
     <section class="project word" aria-labelledby="word">
       <div class="wrap">
         <div class="text">
-          <h2 id="word">Wordhaven</h2>
-          <p>An English and IELTS learning site for Vietnamese speakers.</p>
+          <h3 id="word">Wordhaven</h3>
+          <p class="summary">An English and IELTS learning site for Vietnamese speakers.</p>
           <ul>
             <li>Spaced-repetition vocabulary, IELTS practice and mock exams.</li>
             <li>An AI speaking tutor and essay grading with the Claude API.</li>
             <li>Speech recognition runs on the device where the browser has none.</li>
           </ul>
-          <p class="tech">React, TypeScript, Vite, Claude API, Playwright</p>
+          <ul class="tech" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Claude API</li><li>Playwright</li></ul>
           <!-- When the site is online, replace the "soon" text with: <a class="button" href="https://wordhaven.eduplatform.io.vn">Open Wordhaven</a> -->
           <div class="actions">
             <a class="button" href="https://github.com/nvkhai238/LanguageLearning">Wordhaven source</a>
             <span class="soon">Live demo coming soon</span>
           </div>
         </div>
-        <img src="img/wordhaven.webp" width="1280" height="736" loading="lazy" alt="Wordhaven start page, where a learner picks a target IELTS band and a daily workload">
+        <div class="stage">
+          <img src="img/wordhaven.webp" width="1920" height="1200" loading="lazy" alt="Wordhaven start page, where a learner picks a target IELTS band and a daily workload">
+          <img class="phone" src="img/wordhaven-phone.webp" width="585" height="1200" loading="lazy" alt="">
+        </div>
       </div>
     </section>
 
     <section class="project daily" aria-labelledby="daily">
       <div class="wrap">
         <div class="text">
-          <h2 id="daily">Daily Basis</h2>
-          <p>A personal finance, calendar and study hub on a Rust API.</p>
+          <h3 id="daily">Daily Basis</h3>
+          <p class="summary">A personal finance, calendar and study hub on a Rust API.</p>
           <ul>
             <li>PostgreSQL transactions and ordered row locks keep wallet balances consistent and avoid deadlocks between opposite transfers.</li>
             <li>Bank transactions arrive through SePay and Casso webhooks, with hashed secrets and duplicate-safe retries.</li>
             <li>Passwords use Argon2, and sessions use JWT in HttpOnly cookies.</li>
             <li>External iCal calendars sync in, and tasks can repeat.</li>
           </ul>
-          <p class="tech">Rust (Axum, SQLx), PostgreSQL, Next.js, TypeScript, Docker</p>
+          <ul class="tech" aria-label="Technologies"><li>Rust (Axum, SQLx)</li><li>PostgreSQL</li><li>Next.js</li><li>TypeScript</li><li>Docker</li></ul>
           <!-- When the site is online, replace the "soon" text with: <a class="button" href="https://dailybasis.eduplatform.io.vn">Open Daily Basis</a> -->
           <div class="actions">
             <a class="button" href="https://github.com/nvkhai238/daily-basis">Daily Basis source</a>
             <span class="soon">Live demo coming soon</span>
           </div>
         </div>
-        <img src="img/daily-basis.webp" width="1280" height="736" loading="lazy" alt="Daily Basis spending page with monthly totals and three wallets, filled with sample data">
+        <div class="stage">
+          <img src="img/daily-basis.webp" width="1920" height="1200" loading="lazy" alt="Daily Basis spending page with monthly totals and three wallets, filled with sample data">
+          <img class="phone" src="img/daily-basis-phone.webp" width="585" height="1200" loading="lazy" alt="">
+        </div>
       </div>
     </section>
 
     <section class="project cpr" aria-labelledby="cpr">
       <div class="wrap">
         <div class="text">
-          <h2 id="cpr">CPR Coach</h2>
-          <p>An installable first aid guide that works offline, in Vietnamese and English.</p>
+          <h3 id="cpr">CPR Coach</h3>
+          <p class="summary">An installable first aid guide that works offline, in Vietnamese and English.</p>
           <ul>
             <li>Guides bystanders through CPR, AED use and choking.</li>
             <li>The 100-120 bpm metronome is scheduled on the Web Audio clock, so the rhythm stays exact even in a background tab in Chrome.</li>
             <li>No runtime dependencies. Unit and headless Chrome tests run on every push.</li>
           </ul>
-          <p class="tech">JavaScript (ES modules), PWA, Service Worker, Web Audio API, GitHub Actions</p>
+          <ul class="tech" aria-label="Technologies"><li>JavaScript (ES modules)</li><li>PWA</li><li>Service Worker</li><li>Web Audio API</li><li>GitHub Actions</li></ul>
           <div class="actions">
             <a class="button" href="https://nvkhai238.github.io/CPRCoach/">Open CPR Coach</a>
             <a href="https://github.com/nvkhai238/CPRCoach">CPR Coach source</a>
           </div>
         </div>
-        <img src="img/cpr-coach.webp" width="1280" height="736" loading="lazy" alt="CPR Coach main screen with patient type, method and a compression counter">
+        <div class="stage">
+          <img src="img/cpr-coach.webp" width="1920" height="1200" loading="lazy" alt="CPR Coach main screen with patient type, method and a compression counter">
+          <img class="phone" src="img/cpr-coach-phone.webp" width="585" height="1200" loading="lazy" alt="">
+        </div>
       </div>
     </section>
   </div>
 
+  <div class="about">
   <section class="wrap section" id="experience">
     <h2>Experience and education</h2>
     <article class="row">
@@ -176,19 +200,23 @@
       </div>
     </article>
   </section>
+  </div>
 
   <section class="wrap section" id="skills">
     <h2>Skills</h2>
-    <div class="row"><h3>Backend</h3><p>Java, Spring Boot, Node.js, Rust, Python, PostgreSQL, REST APIs, microservices</p></div>
-    <div class="row"><h3>AI</h3><p>AI agents, LLM applications, RAG</p></div>
-    <div class="row"><h3>Frontend</h3><p>TypeScript, React, Next.js</p></div>
-    <div class="row"><h3>Tools</h3><p>Docker, Git</p></div>
+    <div class="skills">
+      <div><h3>Backend</h3><ul><li>Java</li><li>Spring Boot</li><li>Node.js</li><li>Rust</li><li>Python</li><li>PostgreSQL</li><li>REST APIs</li><li>Microservices</li></ul></div>
+      <div><h3>AI</h3><ul><li>AI agents</li><li>LLM applications</li><li>RAG</li></ul></div>
+      <div><h3>Frontend</h3><ul><li>TypeScript</li><li>React</li><li>Next.js</li></ul></div>
+      <div><h3>Tools</h3><ul><li>Docker</li><li>Git</li></ul></div>
+    </div>
   </section>
 </main>
 
 <footer class="contact" id="contact">
   <div class="wrap">
-    <h2>Contact</h2>
+    <h2>Get in touch</h2>
+    <p class="lead">I am looking for a backend internship. Email is the best way to reach me.</p>
     <a class="mail" href="mailto:ninhkhai238@gmail.com">ninhkhai238@gmail.com</a>
     <div class="actions">
       <a class="button" href="https://github.com/nvkhai238">github.com/nvkhai238</a>
