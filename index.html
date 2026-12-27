@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ninh Van Khai - Software Engineering Student</title>
+<meta name="description" content="Final-year software engineering student at HCMUS with internships at TMA Solutions and Kyanon Digital. Projects in Rust, Node.js, React and LLM applications.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <nav class="wrap" aria-label="Main">
+    <a class="name" href="#main">Ninh Van Khai</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <div class="text">
+      <h1>Ninh Van Khai</h1>
+      <p class="lead">Final-year software engineering student in Ho Chi Minh City, looking for a backend internship building reliable infrastructure for AI agents.</p>
+      <dl class="facts">
+        <div><dt>GPA at HCMUS</dt><dd>8.46/10</dd></div>
+        <div><dt>Internships</dt><dd>2</dd></div>
+        <div><dt>IELTS (2022)</dt><dd>6.5</dd></div>
+      </dl>
+      <div class="actions">
+        <a class="button solid" href="NinhVanKhai-CV.pdf">View CV (PDF)</a>
+        <a class="button" href="https://github.com/nvkhai238">GitHub</a>
+      </div>
+    </div>
+    <div class="shots" aria-hidden="true">
+      <img src="img/eduplatform.webp" width="1280" height="736" alt="">
+      <img src="img/wordhaven.webp" width="1280" height="736" alt="">
+    </div>
+  </section>
+
+  <div id="projects">
+    <section class="project edu" aria-labelledby="edu">
+      <div class="wrap">
+        <div class="text">
+          <h2 id="edu">EduPlatform</h2>
+          <p>An online learning platform with an AI tutor that cites its sources.</p>
+          <ul>
+            <li>The tutor calls tools, streams its answers and finds sources with hybrid vector and full-text search inside PostgreSQL.</li>
+            <li>Retrieval is limited by enrollment, so paid lesson text only reaches learners who bought the course.</li>
+            <li>VNPay (sandbox) orders are confirmed only by the signed server-to-server callback, handled idempotently.</li>
+            <li>JWT auth, role-based access, and CI with API and end-to-end tests.</li>
+          </ul>
+          <p class="tech">React, TypeScript, Express.js, PostgreSQL (pgvector), Prisma, Docker, AWS Lightsail</p>
+          <div class="actions">
+            <a class="button" href="https://eduplatform.io.vn">Open EduPlatform</a>
+            <a href="https://github.com/nvkhai238/EduPlatform">EduPlatform source</a>
+          </div>
+        </div>
+        <img src="img/eduplatform.webp" width="1280" height="736" loading="lazy" alt="EduPlatform home page, in Vietnamese, introducing its courses and AI tutor">
+      </div>
+    </section>
+
+    <section class="project word" aria-labelledby="word">
+      <div class="wrap">
+        <div class="text">
+          <h2 id="word">Wordhaven</h2>
+          <p>An English and IELTS learning site for Vietnamese speakers.</p>
+          <ul>
+            <li>Spaced-repetition vocabulary, IELTS practice and mock exams.</li>
+            <li>An AI speaking tutor and essay grading with the Claude API.</li>
+            <li>Speech recognition runs on the device where the browser has none.</li>
+          </ul>
+          <p class="tech">React, TypeScript, Vite, Claude API, Playwright</p>
+          <!-- When the site is online, replace the "soon" text with: <a class="button" href="https://wordhaven.eduplatform.io.vn">Open Wordhaven</a> -->
+          <div class="actions">
+            <a class="button" href="https://github.com/nvkhai238/LanguageLearning">Wordhaven source</a>
+            <span class="soon">Live demo coming soon</span>
+          </div>
+        </div>
+        <img src="img/wordhaven.webp" width="1280" height="736" loading="lazy" alt="Wordhaven start page, where a learner picks a target IELTS band and a daily workload">
+      </div>
+    </section>
+
+    <section class="project daily" aria-labelledby="daily">
+      <div class="wrap">
+        <div class="text">
+          <h2 id="daily">Daily Basis</h2>
+          <p>A personal finance, calendar and study hub on a Rust API.</p>
+          <ul>
+            <li>PostgreSQL transactions and ordered row locks keep wallet balances consistent and avoid deadlocks between opposite transfers.</li>
+            <li>Bank transactions arrive through SePay and Casso webhooks, with hashed secrets and duplicate-safe retries.</li>
+            <li>Passwords use Argon2, and sessions use JWT in HttpOnly cookies.</li>
+            <li>External iCal calendars sync in, and tasks can repeat.</li>
+          </ul>
+          <p class="tech">Rust (Axum, SQLx), PostgreSQL, Next.js, TypeScript, Docker</p>
+          <!-- When the site is online, replace the "soon" text with: <a class="button" href="https://dailybasis.eduplatform.io.vn">Open Daily Basis</a> -->
+          <div class="actions">
+            <a class="button" href="https://github.com/nvkhai238/daily-basis">Daily Basis source</a>
+            <span class="soon">Live demo coming soon</span>
+          </div>
+        </div>
+        <img src="img/daily-basis.webp" width="1280" height="736" loading="lazy" alt="Daily Basis spending page with monthly totals and three wallets, filled with sample data">
+      </div>
+    </section>
+
+    <section class="project cpr" aria-labelledby="cpr">
+      <div class="wrap">
+        <div class="text">
+          <h2 id="cpr">CPR Coach</h2>
+          <p>An installable first aid guide that works offline, in Vietnamese and English.</p>
+          <ul>
+            <li>Guides bystanders through CPR, AED use and choking.</li>
+            <li>The 100-120 bpm metronome is scheduled on the Web Audio clock, so the rhythm stays exact even in a background tab in Chrome.</li>
+            <li>No runtime dependencies. Unit and headless Chrome tests run on every push.</li>
+          </ul>
+          <p class="tech">JavaScript (ES modules), PWA, Service Worker, Web Audio API, GitHub Actions</p>
+          <div class="actions">
+            <a class="button" href="https://nvkhai238.github.io/CPRCoach/">Open CPR Coach</a>
+            <a href="https://github.com/nvkhai238/CPRCoach">CPR Coach source</a>
+          </div>
+        </div>
+        <img src="img/cpr-coach.webp" width="1280" height="736" loading="lazy" alt="CPR Coach main screen with patient type, method and a compression counter">
+      </div>
+    </section>
+  </div>
+
+  <section class="wrap section" id="experience">
+    <h2>Experience and education</h2>
+    <article class="row">
+      <p class="when">Oct 2026 - Jan 2027</p>
+      <div>
+        <h3>Software Engineering Intern (Frontend)</h3>
+        <p class="where">Kyanon Digital, Ho Chi Minh City</p>
+        <ul>
+          <li>Built the frontend of a client-pitch MVP with the team, implementing UI/UX designs.</li>
+          <li>Used AI coding agents to speed up frontend work; made minor backend optimizations.</li>
+          <li>Built base components and a Storybook library for a restaurant POS system.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="row">
+      <p class="when">Jun 2026 - Aug 2026</p>
+      <div>
+        <h3>Software Engineering Intern (Full-stack)</h3>
+        <p class="where">TMA Solutions, Lab 6, Quang Trung Software City</p>
+        <ul>
+          <li>Built role-based access control for a healthcare app using Spring Boot, PostgreSQL and Next.js.</li>
+          <li>Implemented JWT auth and permission-based access with Spring Security.</li>
+          <li>Built and integrated RESTful microservices using Eureka and OpenFeign.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="row">
+      <p class="when">Nov 2025 - Feb 2026</p>
+      <div>
+        <h3>Technical Support Volunteer</h3>
+        <p class="where">ASIANASA, agricultural digital transformation project</p>
+        <ul>
+          <li>Analyzed digital needs with cooperative owners.</li>
+          <li>Set up online stores for 10+ cooperatives with a free no-code site builder.</li>
+          <li>Trained farmers and handed over the systems for long-term use.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="row">
+      <p class="when">2023 - 2027</p>
+      <div>
+        <h3>Software Engineering major</h3>
+        <p class="where">VNU-HCM University of Science (HCMUS)</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="wrap section" id="skills">
+    <h2>Skills</h2>
+    <div class="row"><h3>Backend</h3><p>Java, Spring Boot, Node.js, Rust, Python, PostgreSQL, REST APIs, microservices</p></div>
+    <div class="row"><h3>AI</h3><p>AI agents, LLM applications, RAG</p></div>
+    <div class="row"><h3>Frontend</h3><p>TypeScript, React, Next.js</p></div>
+    <div class="row"><h3>Tools</h3><p>Docker, Git</p></div>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <a class="mail" href="mailto:ninhkhai238@gmail.com">ninhkhai238@gmail.com</a>
+    <div class="actions">
+      <a class="button" href="https://github.com/nvkhai238">github.com/nvkhai238</a>
+      <a class="button" href="NinhVanKhai-CV.pdf">View CV (PDF)</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
